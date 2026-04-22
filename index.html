@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Valente | Arquitetura & Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/biolink (1).png">
+
+    <link rel="apple-touch-icon" href="img/biolink (1).png">
+</head>
+<body>
+
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+        </label>
+        <em>Alternar Tema</em>
+    </div>
+
+    <main class="container">
+        <header class="profile-header">
+            <div class="profile-image">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&h=200&auto=format&fit=crop" alt="Foto de Perfil">
+            </div>
+            <h1>Ana Valente</h1>
+            <p>Arquiteta & Designer de Interiores. Transformando espaços em experiências únicas.</p>
+        </header>
+
+       <section class="links-section">
+            <a href="https://wa.me/5511999999999?text=Olá!%20Vi%20seu%20BioLink%20e%20gostaria%20de%20um%20orçamento." class="link-card" target="_blank">
+                <span class="icon">📐</span> Solicitar Orçamento
+            </a>
+            <a href="pdf-de-projetos.pdf" class="link-card" target="_blank">
+                <span class="icon">🏢</span> Portfólio em PDF
+            </a>
+            <a href="https://instagram.com/seuusuario" class="link-card" target="_blank">
+                <span class="icon">📸</span> Instagram Profissional
+            </a>
+        </section>
+
+        <section class="portfolio-section">
+            <h2>Trabalhos Recentes</h2>
+            <div class="portfolio-grid">
+                <div class="thumb" onclick="openModal('img/kitchen-4691472_1280.jpg')"><img src="img/kitchen-4691472_1280.jpg" alt="Projeto 1"></div>
+                <div class="thumb" onclick="openModal('img/kitchen-8368660_1280.jpg')"><img src="img/kitchen-8368660_1280.jpg" alt="Projeto 2"></div>
+                <div class="thumb" onclick="openModal('img/living-room-6676758_1280.jpg')"><img src="img/living-room-6676758_1280.jpg" alt="Projeto 3"></div>
+                <div class="thumb" onclick="openModal('img/pexels-kseniachernaya-4450337.jpg')"><img src="img/pexels-kseniachernaya-4450337.jpg" alt="Projeto 4"></div>
+            </div>
+        </section>
+
+        <div id="modal" class="modal" onclick="closeModal()">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="imgModal">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
